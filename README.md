@@ -1,7 +1,7 @@
 # 💫 About Me
 
 👨‍💻 **Who I am:**  
-I'm a Computer Science undergraduate specializing in Artificial Intelligence at Newton School of Technology, Rishihood University (2023–2027). I'm passionate about software engineering, backend development, and building technology that solves real-world problems.
+I'm a Computer Science undergraduate specializing in Artificial Intelligence . I'm passionate about software engineering, backend development, and building technology that solves real-world problems.
 
 🔭 **What I'm focused on:**  
 Exploring backend engineering, scalable systems, distributed architectures, and AI-powered applications. I enjoy understanding how systems work behind the scenes and building reliable, efficient solutions.
